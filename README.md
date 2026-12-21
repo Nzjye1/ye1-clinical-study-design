@@ -97,6 +97,7 @@ Excel 或 CSV 在获准的本机环境处理。工作副本去除姓名、手机
 
 | 项目 | 可接续的工作 |
 | --- | --- |
+| [Ye1 病例选题助手](https://github.com/Nzjye1/ye1-case-research-topics) | 有病例、还没定题时，先判断哪些问题值得单做、哪些适合合写，再为选定的问题准备方案。 |
 | [Ye1 医学文献调研](https://github.com/Nzjye1/ye1-medical-literature-research) | 补查与拟议设计最接近的研究，比较人群、主要结局和观察时间。 |
 | [Ye1 医学研究伦理与登记](https://github.com/Nzjye1/ye1-research-ethics-registration) | 沿用已确认的研究方案和 CRF 准备申请表与登记字段。 |
 | [Ye1 临床医学数据整理](https://github.com/Nzjye1/ye1-clinical-data-organizing) | 按收数方案提取分散在临床记录中的变量。 |
